@@ -155,7 +155,7 @@ No-JS 환경을 위해 `magazine/index.html`의 `<h1>MAGAZINE</h1>`과 `mastSub`
 |---|---|---|
 | `hero-lobby.jpg` | `hospital_lobby_art_1776426527912.png` | 히어로 — 전폭 로비 라운지 (1024×1024, ≤250KB) |
 | `clinic-55-stand.jpg` | `waiting_room.jpg` | 2-up — `55" Portrait · 설치 예시` (1024×621) |
-| `lobby-wide.jpg` | `hospital_mockup.png` | 2-up — `90" Landscape · 설치 예시` (1024×1024) |
+| `lobby-wide.jpg` | `art507-90inch-stand-lobby-v3.png` | 2-up — `90" Landscape · 설치 예시` (1280×720, v2.1) |
 
 - `assets/works/` 8점은 2026 강원 × 서울 소공 디지털아트페스타 전시작 목록에서 고른 대표작이며,
   긴 변 1200px 이하·240KB 이하로 줄여 올렸습니다. 작품명은 목록의 "작품명 및 디지털 창작명"을 그대로 썼습니다.
