@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>매거진 — ART507 Digital Art</title>
-  <meta name="description" content="ART507 Digital Art 매거진 — 디지털아트 소식과 전시 기록, 작품 해설을 한 편씩 발행합니다. 2026 강원 × 서울 소공 디지털아트페스타 기록, 공간 구독과 홍보영상, 큐레이션 노트.">
+  <title>MAGAZINE — ART507 Digital Art Journal · Vol. 001</title>
+  <meta name="description" content="ART507 Digital Art Journal Vol. 001 — 큐레이션, 공모전(OPEN CALL), 해외·국내 디지털아트 소식, 인터뷰를 한 호에 담는 잡지형 매거진. 2026 강원 × 서울 소공 디지털아트페스타 커버 스토리.">
   <meta name="robots" content="index,follow">
   <meta name="author" content="(주)ART507">
   <meta name="theme-color" content="#FFFFFF">
@@ -13,16 +13,16 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ART507 Digital Art">
   <meta property="og:locale" content="ko_KR">
-  <meta property="og:title" content="매거진 — ART507 Digital Art">
-  <meta property="og:description" content="디지털아트 소식과 전시 기록, 작품 해설을 한 편씩 발행합니다.">
+  <meta property="og:title" content="MAGAZINE — ART507 Digital Art Journal · Vol. 001">
+  <meta property="og:description" content="큐레이션, 공모전, 해외·국내 디지털아트 소식, 인터뷰 — ART507 Digital Art Journal Vol. 001.">
   <meta property="og:url" content="https://marcopark703.github.io/digitalart/magazine/">
   <meta property="og:image" content="https://marcopark703.github.io/digitalart/assets/og-image.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="ART507 Digital Art — 공간이 작품이 되는 화면">
+  <meta property="og:image:alt" content="로비 라운지 벽면에 설치된 프레임형 디지털아트 디스플레이 — 설치 예시">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="매거진 — ART507 Digital Art">
-  <meta name="twitter:description" content="디지털아트 소식과 전시 기록, 작품 해설을 한 편씩 발행합니다.">
+  <meta name="twitter:title" content="MAGAZINE — ART507 Digital Art Journal · Vol. 001">
+  <meta name="twitter:description" content="큐레이션, 공모전, 해외·국내 디지털아트 소식, 인터뷰 — ART507 Digital Art Journal Vol. 001.">
   <meta name="twitter:image" content="https://marcopark703.github.io/digitalart/assets/og-image.jpg">
 
   <link rel="icon" type="image/svg+xml" href="../assets/brand/favicon.svg">
@@ -35,13 +35,13 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,300..800;1,14..32,300..800&family=Noto+Serif+KR:wght@400;500;600&display=swap">
   <link rel="stylesheet" media="print" onload="this.media='all'" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"></noscript>
-  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="stylesheet" href="../assets/css/site.css?v=2.0">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Blog",
-    "name": "ART507 Digital Art Magazine",
+    "name": "ART507 Digital Art Journal",
     "url": "https://marcopark703.github.io/digitalart/magazine/",
     "inLanguage": "ko",
     "publisher": {
@@ -81,9 +81,9 @@
         <span class="brand__a">ART507</span><span class="brand__b">Digital Art</span>
       </a>
       <nav class="topnav" aria-label="주요 메뉴">
-        <a class="topnav__link" href="../index.html#subscribe">구독 안내</a>
-        <a class="topnav__link" href="../index.html#services">전시·제작</a>
-        <a class="topnav__link" href="../index.html#archive">작품 아카이브</a>
+        <a class="topnav__link" href="../index.html#space">공간 예시</a>
+        <a class="topnav__link" href="../index.html#lineup">라인업</a>
+        <a class="topnav__link" href="../index.html#works">작품</a>
         <a class="topnav__link" href="./" aria-current="page">매거진</a>
         <a class="topnav__link" href="../index.html#contact">문의</a>
       </nav>
@@ -91,36 +91,33 @@
   </header>
 
   <main id="main">
-    <header class="mag-head">
-      <p class="mag-head__topline">
-        <span>(주)ART507 · Magazine</span>
-        <span>뉴스 · 블로그 · 큐레이션 저널</span>
+    <header class="mast" id="mast">
+      <p class="mast__top">
+        <span>(주)ART507 · Digital Art Journal</span>
+        <span id="mastIssue">Vol. 001 · 2026 DECEMBER</span>
       </p>
-      <h1 class="mag-head__title">MAGAZINE</h1>
-      <p class="mag-head__desc">디지털아트 소식과 전시 기록, 작품 해설을 한 편씩 발행합니다. 2026 강원 × 서울 소공 디지털아트페스타의 기록에서 시작해, 공간 구독과 작품 이야기를 이어 갑니다.</p>
+      <h1 class="mast__title" id="mastTitle">MAGAZINE</h1>
+      <p class="mast__sub" id="mastSub">ART507 Digital Art Journal · Vol. 001</p>
     </header>
 
-    <div class="mag-wrap">
+    <div class="magwrap">
       <noscript><p class="mag-msg">매거진을 보시려면 브라우저의 JavaScript를 켜 주세요.</p></noscript>
-      <section id="magList" class="post-list" aria-label="글 목록"></section>
+      <div id="magFront" class="magfront"></div>
       <article id="magArticle" class="article" hidden></article>
     </div>
   </main>
 
   <footer class="sitefoot" aria-label="사이트 정보">
     <div class="sitefoot__inner">
-      <div>
-        <p class="sitefoot__brand"><b>ART507</b> <span>Digital Art</span></p>
-        <p class="sitefoot__meta">(주)ART507 · 담당 박형준 · <a href="tel:0504-0800-1177">0504-0800-1177</a> · <a href="mailto:marco@novabossa.co.kr">marco@novabossa.co.kr</a></p>
-      </div>
+      <p class="sitefoot__brand"><b>ART507</b> <span>Digital Art</span></p>
       <nav class="sitefoot__links" aria-label="관련 사이트">
-        <a href="https://marcopark703.github.io/glass-art/" target="_blank" rel="noopener">Glass Art Vol. 001 아카이브 ↗</a>
-        <a href="https://novabossa.co.kr/" target="_blank" rel="noopener">NOvaBOssA ↗</a>
+        <a href="https://marcopark703.github.io/glass-art/" target="_blank" rel="noopener">Glass Art Vol. 001 ↗</a>
+        <a href="https://novabossa.co.kr/" target="_blank" rel="noopener">novabossa.co.kr ↗</a>
       </nav>
       <p class="sitefoot__copy">© 2026 (주)ART507. All rights reserved. ART507 Digital Art.</p>
     </div>
   </footer>
 
-  <script src="../assets/js/site.js" defer></script>
+  <script src="../assets/js/site.js?v=2.0" defer></script>
 </body>
 </html>
