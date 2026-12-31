@@ -1,0 +1,128 @@
+{
+  "name": "ART507 Digital Art",
+  "company": "(주)ART507",
+  "url": "https://marcopark703.github.io/digitalart/",
+  "pricingMode": "custom",
+  "pricingLabel": "맞춤 견적 문의",
+  "pricingNote": "구독료는 디스플레이 구성과 공간 조건에 따라 달라져, 상담 후 맞춤 견적으로 안내합니다.",
+  "prices": {
+    "32": "",
+    "55": "",
+    "90": ""
+  },
+  "contact": {
+    "manager": "박형준",
+    "phone": "0504-0800-1177",
+    "email": "marco@novabossa.co.kr"
+  },
+  "links": {
+    "glassArt": "https://marcopark703.github.io/glass-art/",
+    "novabossa": "https://novabossa.co.kr/"
+  },
+  "displayLineup": [
+    {
+      "key": "32",
+      "label": "32인치 세로형",
+      "inch": 32,
+      "orientation": "Portrait",
+      "widthMm": 421,
+      "heightMm": 724,
+      "standIncluded": "1,261 ~ 1,461 mm",
+      "space": "입구·소형 공간"
+    },
+    {
+      "key": "55",
+      "label": "55인치 세로형",
+      "inch": 55,
+      "orientation": "Portrait",
+      "widthMm": 680,
+      "heightMm": 1210,
+      "standIncluded": "1,600 mm",
+      "space": "로비·라운지·세로형 작품"
+    },
+    {
+      "key": "90",
+      "label": "90인치 가로형",
+      "inch": 90,
+      "orientation": "Landscape",
+      "widthMm": 2000,
+      "heightMm": 1150,
+      "standIncluded": "1,700 mm",
+      "space": "메인홀·가로형 영상 작품"
+    }
+  ],
+  "works": [
+    {
+      "no": "01",
+      "exhibitionNo": "전시작 01",
+      "artist": "빈센트 반 고흐",
+      "artistEn": "Vincent van Gogh",
+      "title": "론강의 별빛이 흐르는 다리",
+      "image": "assets/works/01-vangogh-starry-bridge.jpg",
+      "alt": "밤의 론강 위로 별빛이 흐르는 빈센트 반 고흐의 풍경"
+    },
+    {
+      "no": "02",
+      "exhibitionNo": "전시작 03",
+      "artist": "빈센트 반 고흐",
+      "artistEn": "Vincent van Gogh",
+      "title": "밤의 테라스",
+      "image": "assets/works/02-vangogh-night-terrace.jpg",
+      "alt": "별이 총총한 하늘 아래 노란 불빛의 카페 테라스"
+    },
+    {
+      "no": "03",
+      "exhibitionNo": "전시작 04",
+      "artist": "빈센트 반 고흐",
+      "artistEn": "Vincent van Gogh",
+      "title": "황금빛 밀밭의 비상",
+      "image": "assets/works/03-vangogh-wheatfield.jpg",
+      "alt": "구름 낀 하늘과 까마귀 떼 위로 펼쳐진 황금빛 밀밭"
+    },
+    {
+      "no": "04",
+      "exhibitionNo": "전시작 06",
+      "artist": "스리주",
+      "artistEn": "Sreeju",
+      "title": "환상의 에덴동산",
+      "image": "assets/works/04-sreeju-eden-garden.jpg",
+      "alt": "정원과 인물이 화면 가득 펼쳐진 스리주의 채색화"
+    },
+    {
+      "no": "05",
+      "exhibitionNo": "전시작 09",
+      "artist": "이두섭",
+      "artistEn": "Lee Doseop",
+      "title": "인왕산의 비트 – K아트의 탄생",
+      "image": "assets/works/05-lee-doseop-inwangsan.jpg",
+      "alt": "인왕산 능선 아래 K아트의 인물들이 나란히 선 작품"
+    },
+    {
+      "no": "06",
+      "exhibitionNo": "전시작 12",
+      "artist": "김명식",
+      "artistEn": "Kim Myungsik",
+      "title": "행복을 피우는 꽃 Flower 1",
+      "image": "assets/works/06-kim-myungsik-flower.jpg",
+      "alt": "어두운 들판 위로 분홍빛 꽃 두 송이가 피어난 김명식의 작품"
+    },
+    {
+      "no": "07",
+      "exhibitionNo": "전시작 14",
+      "artist": "빈센트 반 고흐",
+      "artistEn": "Vincent van Gogh",
+      "title": "태양을 품은 해바라기 – 고흐의 꿈",
+      "image": "assets/works/07-vangogh-sunflowers.jpg",
+      "alt": "노란 배경에 해바라기 꽃다발이 담긴 꽃병"
+    },
+    {
+      "no": "08",
+      "exhibitionNo": "전시작 16",
+      "artist": "소날 바르슈네야",
+      "artistEn": "Sonal Barshneya",
+      "title": "꽃이 피어나는 순간 – 튤립의 생명",
+      "image": "assets/works/08-sonal-tulip.jpg",
+      "alt": "붉은 튤립 열 송이가 정면으로 피어난 작품"
+    }
+  ]
+}

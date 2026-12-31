@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://marcopark703.github.io/digitalart/sitemap.xml
