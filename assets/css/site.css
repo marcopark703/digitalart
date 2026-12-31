@@ -288,11 +288,11 @@ body[data-page="magazine"] .topbar {
 }
 
 /* --------------------------------------------------------------------------
-   01 설치 예시 (2-up)
+   01 설치 예시 (3-up — 32" Portrait · 55" Portrait · 90" Landscape)
    -------------------------------------------------------------------------- */
 .spaces {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(14px, 2vw, 26px);
 }
 .space { min-width: 0; }
@@ -1271,8 +1271,13 @@ body[data-page="magazine"] .sitefoot { max-width: 1000px; }
   .hero__stage img { aspect-ratio: 16 / 9; }
 }
 
+@media (max-width: 900px) {
+  /* 태블릿: 2-up + 마지막 가로 컷(90")이 한 줄을 넓게 채우는 2+1 */
+  .spaces { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .spaces > .space:last-child { grid-column: 1 / -1; }
+}
+
 @media (max-width: 820px) {
-  .spaces { grid-template-columns: 1fr; }
   .lineup { grid-template-columns: 1fr; }
   .display-card { padding: 16px 16px 18px; }
   .display-card__size { font-size: 40px; }
@@ -1287,6 +1292,7 @@ body[data-page="magazine"] .sitefoot { max-width: 1000px; }
 }
 
 @media (max-width: 700px) {
+  .spaces { grid-template-columns: 1fr; }
   .topbar__inner { flex-wrap: wrap; padding-top: 2px; padding-bottom: 0; gap: 0 14px; }
   .brand { padding: 9px 0 4px; }
   .brand__a { font-size: 14.5px; }

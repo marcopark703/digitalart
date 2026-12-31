@@ -20,7 +20,7 @@ data/magazine.json         ★ 매거진 단일 데이터 (호 정보 · 커버 
 data/site.json             가격 표기 · 연락처 · 디스플레이 규격 · 작품 목록
 assets/css/site.css        공용 스타일 (홈 · 매거진 · 본문)
 assets/js/site.js          공용 스크립트 (상단 바 · 가격 표기 · 작품 라이트박스 · 매거진 렌더)
-assets/spaces/             설치 예시 이미지 3컷 (hero-lobby · clinic-55-stand · lobby-wide)
+assets/spaces/             설치 예시 이미지 4컷 (hero-lobby · clinic-32-stand · clinic-55-stand · lobby-wide)
 assets/works/              2026 소공 디지털아트페스타 대표 작품 8점 (≤1200px, ≤240KB)
 assets/display-lineup.jpg  32"/55"/90" 실측 스케일 다이어그램 (896×1200)
 assets/og-image.jpg        og:image (1200×630, 히어로 컷)
@@ -148,14 +148,15 @@ No-JS 환경을 위해 `magazine/index.html`의 `<h1>MAGAZINE</h1>`과 `mastSub`
 
 ## 설치 예시 이미지 메모
 
-`assets/spaces/`의 세 컷은 공간 연출 목업 이미지이며, 실제 특정 병원·업체의 설치 사진이 아닙니다.
+`assets/spaces/`의 네 컷은 공간 연출 목업 이미지이며, 실제 특정 병원·업체의 설치 사진이 아닙니다.
 그래서 캡션에 `설치 예시`라고만 표기합니다.
 
 | 파일 | 원본 | 용도 |
 |---|---|---|
 | `hero-lobby.jpg` | `hospital_lobby_art_1776426527912.png` | 히어로 — 전폭 로비 라운지 (1024×1024, ≤250KB) |
-| `clinic-55-stand.jpg` | `waiting_room.jpg` | 2-up — `55" Portrait · 설치 예시` (1024×621) |
-| `lobby-wide.jpg` | `art507-90inch-stand-lobby-v3.png` | 2-up — `90" Landscape · 설치 예시` (1280×720, v2.1) |
+| `clinic-32-stand.jpg` | `art507-32inch-white-clinic.png` | 3-up 첫 컷 — `32" Portrait · 설치 예시` (1280×720, 186KB, q88 4:4:4 progressive, v2.2) |
+| `clinic-55-stand.jpg` | `waiting_room.jpg` | 3-up 둘째 컷 — `55" Portrait · 설치 예시` (1024×621) |
+| `lobby-wide.jpg` | `art507-90inch-stand-lobby-v3.png` | 3-up 셋째 컷 — `90" Landscape · 설치 예시` (1280×720, v2.1) |
 
 - `assets/works/` 8점은 2026 강원 × 서울 소공 디지털아트페스타 전시작 목록에서 고른 대표작이며,
   긴 변 1200px 이하·240KB 이하로 줄여 올렸습니다. 작품명은 목록의 "작품명 및 디지털 창작명"을 그대로 썼습니다.
